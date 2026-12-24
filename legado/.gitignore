@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.tmp
+
+# Build / dist (PyInstaller, Inno Setup)
+/build/
+/dist/
+
+# Gerado pelo Conduit.spec na hora do build
+packaging/version_info.txt

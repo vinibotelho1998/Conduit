@@ -1,3 +1,9 @@
+/target/
+/pacotes/
+__pycache__/
+*.pyc
+
+# Da versão anterior
 __pycache__/
 *.pyc
 .venv/

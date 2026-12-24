@@ -1,0 +1,19 @@
+//! Tudo que o Conduit sabe fazer sem a tela.
+pub mod auth;
+pub mod codigo_gerado;
+pub mod cofre;
+pub mod cookies;
+pub mod curl;
+pub mod disco;
+pub mod envio;
+pub mod formatos;
+pub mod historico;
+pub mod http;
+pub mod json;
+pub mod modelo;
+pub mod rede;
+pub mod sftp;
+pub mod variaveis;
+pub mod workspaces;
+pub mod x509;
+pub mod yaml;
